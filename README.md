@@ -76,7 +76,7 @@ python main.py ../commands.yml results.json io.hextree.attacksurface1
 Clone the repository and navigate to the project directory:
 
 ```bash
-git clone https://github.com/yourusername/auto-drozer.git
+git clone https://github.com/0xbinder/AutoDrozer.git
 cd auto-drozer
 ```
 
